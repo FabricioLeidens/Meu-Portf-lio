@@ -1,0 +1,278 @@
+:root {
+    --text-color: black;
+    --link-color: #886F68;
+    --background-color: #D1CCDC;
+    --border-color: #4D5061;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Lato", sans-serif ;
+    background-color: #F5EDF0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Configurando a navbar do portfólio*/
+
+#navbar a {
+    color: #D1CCDC;
+    text-decoration: none;
+}
+
+#navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem 3rem;
+    background-color: #3c404d;
+    box-shadow: 0 5px 10px -5px rgba(0, 0, 0, 1);
+    margin-bottom: 2rem;
+}
+
+#navbar .right ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin-left: 22rem;
+}
+
+#navbar .right li {
+    margin-left: 1rem;
+}
+
+#aboutme {
+    margin-bottom: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3rem;
+    gap: 35px
+}
+
+#aboutme .description {
+    flex: 5;
+}
+
+#aboutme .description h1{
+    font-size: 40px;
+}
+
+#aboutme .heroshot {
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+
+#aboutme .text {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#aboutme .heroshot img{
+    width: 350px;
+    height: 390px;
+    border-radius: 50%;
+    border: 5px solid var(--border-color);
+    size-adjust: 100px;
+}
+
+#graduation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+    padding: 5rem;
+}
+
+#graduation  p {
+    margin-top: 20px;
+}
+
+#graduation .skills-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 20rem;
+}
+
+.skills-container {
+    margin-top: 3rem;
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 1.5rem; 
+}
+
+.custom{
+  color: #090909;
+  padding: 0.7em 1.7em;
+  font-size: 18px;
+  border-radius: 0.5em;
+  background: #e8e8e8;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s;
+  box-shadow: 6px 6px 12px #c5c5c5, -6px -6px 12px #ffffff;
+}
+
+#projects h1{
+    text-align: center;
+    justify-content: center;
+    padding: 0 2rem;
+    margin-bottom: 2rem;
+}
+
+#projects .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+#projects .card {
+    width: 300px;
+    height: 300px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px #090909;
+    text-align: center;
+}
+
+#projects .title-card {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+#projects .card-description {
+    padding: 1rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.button {
+    border: 1px solid black;
+    background-color: #3c404d;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.button-demo {
+    border: 1px solid black;
+    background-color: #3c404d;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+
+}
+
+#contact {
+    margin-top: 10rem;
+    margin-bottom: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact h1{
+    margin-bottom: 30px;
+}
+
+#contact .contact-container{
+    margin-top: 3rem;
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 1.5rem; 
+}
+
+#contact.content-card {
+    /* Estilo do card de contato */
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px; /* Largura máxima do card */
+    margin: 0 auto; /* Centraliza o card na página */
+    text-align: left;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /* Espaço entre os campos */
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: vertical; /*redimensiona verticalmente */
+}
+
+.contact-form button {
+    /* Estilo do botão de envio */
+    background-color: #3c404d;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+#contact h2{
+    margin-top: 50px;
+}
+
+
+.content-card {
+    margin-top: 30px;
+}
+.contact-form button:hover {
+    background-color: #5b6070;
+}
+
+.button:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2); 
+} 
+
+.button-demo:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}  

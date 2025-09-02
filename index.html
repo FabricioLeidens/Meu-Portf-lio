@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=M+PLUS+2:wght@100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Aqui vou configurar a navbar de um jeito simples sem colocar muita coisa, minha intenção é minimalismo-->
+    <nav id="navbar">
+        <div class="left">
+            <a id="name" href="#">Fabrício Leidens</a>
+        </div>
+        <div class="right">
+            <ul>
+                <li><a href="#aboutme">Sobre mim</a></li>
+                <li><a href="#graduation">Formação</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Aqui será o corpo do site, pretendo fazer com que cada div se mantenha na tela indivualmente.-->
+    <main>
+        <div id="aboutme"> <!-- Descrição-->
+            <div class="description">
+                <h1>Olá, me chamo Fabrício Leidens</h1>
+                <p class="text">tenho 22 anos, moro no Rio Grande do Sul e atualmente estou fazendo Engenharia de Software na Uninter. Gosto muito de ouvir música, ler alguns livros (sou apaixonado por fantasia) e amo jogar videogame, meu jogo favorito atualmente é The Legends of Zelda: Ocarina of Time! 
+                <p>Meu objetivo atual é conseguir um emprego como desenvolvedor na área de back-end e em algum momento poder viver fora do Brasil. Atualmente estou aperfeiçoando minhas habilidades em Javascript, HTML e CSS e eventualmente focar em C# ou Python</p>
+            </div>
+            <div class="heroshot"> <!-- Foto do herói-->
+                <img src="images/eu3.png" alt="hero-shot">
+            </div>
+
+        </div>
+        <div id="graduation"> <!-- Formação, faculdade e habilidades.-->
+            
+            <div class="formacao">
+                <h1 class="title">Formação</h1>
+                <p>Atualmente estou no 2º semestre de Engenharia de Software na Uninter.</p>
+            </div>
+
+            <div class="#idiomas">
+                <h2 class="title">Idiomas</h2>
+                <p>Possuo nível de Inglês Intermediário e comecei a estudar japonês recentemente e pretendo ser fluente em ambas as linguagens</p>
+            </div>
+            <div class="skills-section">
+             <h2>Skills</h2>
+             <div class="skills-container">
+            <span class="custom">HTML</span> <span class="custom">CSS</span> <span class="custom">Javascript</span> <span class="custom">C#</span>
+            </div>
+        </div>
+    </div>
+        <div id="projects"><!-- Projetos, um ao lado do outro-->
+            <h1>Projetos</h1>
+            <div class="content">
+                <div class="card">
+                <p class="title-card">Hobuild</p>
+                <p class="card-description">O projeto Hobuild é um site que estou criando para mostrar algumas promoções de forma aleatória. Todo dia será gerado um card, com uma build de computador diferente de forma aleatória puxando seus preços e descrições.</p>
+                    <a class="button" href="https://github.com/Hlaruva/Hobuild" target="_blank" rel="noopener noreferrer">Github</a>
+                    <a class="button-demo">Demo</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="contact"> <!-- redes sociais e e-mail -->
+            <h1>Contato</h1>
+            <div class="contact-container">
+                 <a class ="button" href="http://github.com/hlaruva" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+                 <a class="button" href="https://www.linkedin.com/in/fabricio-leidens-44a650239/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+            </a>
+            </div>
+            <h2>Entre em contato comigo</h2>
+            <div id="form" class="content-card">
+    <form action="https://formspree.io/f/SEU_ID_DO_FORMSPREE" method="POST" class="contact-form">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Mensagem:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+            </div>
+            
+        </div>
+    </main>
+</body>
+</html>
